@@ -1,0 +1,7 @@
+# Environment variables (ห้ามนำขึ้น Git เด็ดขาด)
+.env
+.env.local
+
+# Go binaries
+/water-auth
+*.exe
